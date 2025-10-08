@@ -1,0 +1,102 @@
+/* Reset e fonte global */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #f5f7fb;
+  color: #222;
+}
+
+/* Container principal */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Títulos */
+h1 {
+  margin-top: 0;
+}
+
+/* Layout flexível */
+.row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.col {
+  flex: 1;
+}
+
+/* Formulários */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+/* Botões */
+button {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button.secondary {
+  background: #6b7280;
+}
+
+.small {
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+/* Saída e notas */
+.output {
+  background: #f8fafc;
+  border: 1px dashed #e6eefc;
+  padding: 12px;
+  border-radius: 6px;
+  font-family: monospace;
+  white-space: pre-wrap;
+}
+
+.note {
+  color: #555;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+/* Rodapé */
+.footer {
+  margin-top: 18px;
+  color: #666;
+  font-size: 13px;
+}
